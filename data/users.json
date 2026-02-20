@@ -1,0 +1,14 @@
+[
+  {
+    "username": "admin",
+    "password_hash": "395910a03a27eff67c3c9616e7d3f5729bd768d2aee7415ac8956f26a7b61b17",
+    "salt": "ae8116949fa90f7f08d49d36a415b5a1",
+    "is_admin": true
+  },
+  {
+    "username": "newuser",
+    "password_hash": "732a844cab33e010ff43af96e9d2accc15f29a2092e9b9e6f9a6508bf352eeb9",
+    "salt": "4842bca31e4fac88fc30f56bdd3940e7",
+    "is_admin": false
+  }
+]

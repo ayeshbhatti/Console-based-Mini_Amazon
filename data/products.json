@@ -1,0 +1,62 @@
+[
+  {
+    "product_id": "P1001",
+    "name": "USB-C Cable",
+    "price": 9.99,
+    "stock": 30
+  },
+  {
+    "product_id": "P1002",
+    "name": "Wireless Mouse",
+    "price": 19.99,
+    "stock": 15
+  },
+  {
+    "product_id": "P1003",
+    "name": "Laptop Stand",
+    "price": 24.5,
+    "stock": 10
+  },
+  {
+    "product_id": "P1004",
+    "name": "Bluetooth Headphones",
+    "price": 49.9,
+    "stock": 8
+  },
+  {
+    "product_id": "P1005",
+    "name": "Notebook (A5)",
+    "price": 2.99,
+    "stock": 50
+  },
+  {
+    "product_id": "P1006",
+    "name": "Apple Macbook Air",
+    "price": 799.99,
+    "stock": 10
+  },
+  {
+    "product_id": "P1007",
+    "name": "Wireless Keyboard",
+    "price": 44.99,
+    "stock": 20
+  },
+  {
+    "product_id": "P1008",
+    "name": "Iphone 17",
+    "price": 1599.99,
+    "stock": 5
+  },
+  {
+    "product_id": "P1009",
+    "name": "MousePad",
+    "price": 2.99,
+    "stock": 30
+  },
+  {
+    "product_id": "P1010",
+    "name": "HDMI-Cable",
+    "price": 12.99,
+    "stock": 8
+  }
+]
